@@ -1,0 +1,219 @@
+
+.parent {
+     display: flex;
+     height: 100vh;
+}
+.sidebar{
+    background: linear-gradient(109.6deg, rgb(36, 45, 57) 11.2%, rgb(16, 37, 60) 51.2%, rgb(0, 0, 0) 98.6%);   
+    width:15%;
+    color:white;
+    height:580px;
+    
+}
+button{
+    border-radius: 5px;
+    height:30px;
+    margin-left:20px;
+    width:130px;
+    margin-top:30px;
+    background-color: ;
+    color:rgb(1, 9, 17);
+    
+}
+.sidebar button:hover{
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.849);
+}
+.logo{
+
+    height:45px;
+    width:45px;
+    border-radius: 50px;
+    
+}
+#logototal{
+    margin-left: 17px ;
+    
+    display:flex;
+    padding-bottom: 10px;
+    color:#a0c9ff;
+    margin-bottom: 50px;
+    height:42px;
+    
+}
+.profilepic{
+    height: 45px;
+    width:45px;
+    border-radius: 50px;
+}
+.profilesection{
+    margin-top:180px;
+    margin-left: 18px;
+    display:flex;
+    gap:10px;
+}
+.main{
+    flex: 1;
+    display: flex;
+   flex-direction: column;
+
+}
+.header{
+    display:flex;
+    color:white;
+    background: linear-gradient(109.6deg, rgb(36, 45, 57) 11.2%, rgb(16, 37, 60) 51.2%, rgb(0, 0, 0) 98.6%);   
+
+    height:55px;
+    gap:200px;
+    
+
+}
+
+
+.content{
+    flex:1;
+    padding:15px;
+    gap:20px;
+}
+.posts{
+    display:flex;
+    gap:20px;
+    flex:3;
+}
+.post{
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    border-radius:10px;
+    
+    width:230px;
+    padding:10px;
+    height:auto;
+    gap:10px;
+}
+.post:hover{
+    border: 2px solid rgb(47, 196, 255);
+}
+.post a{
+    /* background-color: rgb(195, 241, 238); */
+    /* border:1px solid black; */
+    box-shadow: 0 0 15px rgba(16, 149, 158, 0.4);
+    border-radius: 5px;
+    padding:2px;
+    
+}
+#anon{
+    margin-left:65px;
+}
+
+.post button{
+    width:60px;
+    border:1px solid rgb(3, 126, 118);
+    border-radius: 50px;
+}
+
+.profilebox{
+    box-shadow: 0 0 15px rgba(109, 32, 32, 0.4);
+    width:240px;
+    margin-left: 50px;
+    border-radius: 9px;
+    height:310px;
+}
+.posttypes{
+    margin-left: 80px;
+}
+.posttypes a{
+    margin-left:10px;
+    background-color: #a0c9ff;
+    padding:10px;
+    border-radius: 10px;
+    gap:40px;
+    
+}
+.myposts{
+    margin-top: 20px;
+    box-shadow: 0 0 15px rgba(109, 32, 32, 0.4);
+    height:130px;
+    padding-top: 30px;
+    border-radius: 17px;
+    padding-left: 5px;
+}
+.eddelbtn{
+    margin-top: -25px;
+}
+.inputbox{
+    margin-left: 60px;
+    box-shadow: 0 0 40px rgba(5, 35, 233, 0.4);
+    border-radius: 10px;
+    padding:40px;
+    width:400px;
+    padding-top: 3px;
+    height:450px;
+}
+.inputbox button{
+    margin-top: 4px;
+    border-radius: 10px;
+    width:68px;
+    padding:0px;
+    border: 0px;
+    background-color: rgb(247, 223, 192);
+}
+
+.inputbox button:hover{
+    box-shadow: 0 0 10px rgba(18, 7, 234, 0.4);
+}
+
+.alltoshow{
+    border: 1px solid rgb(34, 182, 208);
+    width:250px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border-top: 5px solid rgb(18, 172, 189);
+}
+.rules{
+
+    border: 1px solid rgb(34, 182, 208);
+    width:250px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border-left: 5px solid rgb(18, 172, 189);   
+}
+.outerpercent{
+    border: 1px solid black;
+   height:10px;
+   width:200px;
+   border-radius: 10px;
+}
+.percent1{
+  /* border:1px solid red; */
+  border-radius: 10px;
+  height:10px;
+  width:150px;
+  background-color: #a0c9ff;
+  margin-top: 0px;
+  
+}
+.percent2{
+  /* border:1px solid red; */
+  border-radius: 10px;
+  height:10px;
+  width:70px;
+  background-color: #a0c9ff;
+  margin-top: 0px;
+  
+  
+}
+
+.section{
+    display:none;
+
+}
+.section.active{
+    display:block;
+}
+.commentdiv{
+    border: none;
+    display:flex;
+    margin-top:5px;
+}
+.commentbtn{
+    background-color: #a0c9ff;
+    margin-top: 0px;
+}
